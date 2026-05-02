@@ -4,6 +4,11 @@
 > Comparative Study of 5 IR Models · 7 Evaluation Metrics · Group Assignment 2025–2026
 
 ---
+Name of students 
+1.Emran Mohammed UGR/5671/17
+2.Kaleab Adugna UGR/8128/17
+3.Dagim Shumey UGR/8779/17
+4.Ezra Abbi UGR/9386/17
 
 ## Table of Contents
 
